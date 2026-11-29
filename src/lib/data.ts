@@ -107,8 +107,8 @@ export const beforeAfter: BeforeAfterItem[] = [
     id: "911-silver",
     title: "Two-stage correction",
     service: "Paint Correction + Ceramic",
-    car: "Porsche 911 · GT Silver",
-    image: { src: u("1614162692292-7ac56d7f7f1e"), alt: "Silver Porsche 911 on the road" },
+    car: "Porsche 911 · Carrara White",
+    image: { src: u("1613921568536-555645be4032"), alt: "White Porsche in a modern showroom" },
   },
   {
     id: "458-red",
@@ -157,7 +157,7 @@ export const gallery: GalleryItem[] = [
   { id: "g9", title: "Snow foam pre-wash", category: "Exterior", src: u("1761312834150-4beefff097a7"), alt: "Black car covered in soap suds during wash" },
   { id: "g10", title: "Steering & controls", category: "Interior", src: u("1661336878257-1c51b5af959a"), alt: "Close-up of a car steering wheel" },
   { id: "g11", title: "Deep gloss — Rosso finish", category: "Coating", src: u("1567410508636-da81b03875a7"), alt: "Macro of glossy red car paint" },
-  { id: "g12", title: "Full-body clear film", category: "Protection", src: u("1613921568536-555645be4032"), alt: "White Porsche in a modern showroom" },
+  { id: "g12", title: "Full-body clear film", category: "Protection", src: u("1683217253769-d72ce68f3a65"), alt: "White sports car parked in front of a building" },
 ];
 
 export const processSteps = [
